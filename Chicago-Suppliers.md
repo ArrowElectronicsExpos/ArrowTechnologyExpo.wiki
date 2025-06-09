@@ -18,11 +18,10 @@ Times:
 * $3,000 seminar + booth (FULL booth must be purchased, no sharing or splitting)
 * $2,000 booth (limited to a maximum of 2 suppliers sharing/splitting per booth)
 
-Registration Sites
+#Registration Sites
 * Booth and Seminar Request Site: https://forms.office.com/r/XrzYd6CRi9
 * Seminar Abstract Submission: https://forms.office.com/r/LU8bi7EF6Z
 
-All other questions can be directed to ChicagoATE@arrow.com
 
 # MARCOM Form Download
 [2025 ATE Marcom Form Booth and Seminar](https://github.com/ArrowElectronicsExpos/ArrowTechnologyExpo/blob/main/docs/Chicago/Suppliers/MarcomForms/2025%20ATE%20Marcom%20Form%20(Booth%20%2B%20Seminar).xlsx?raw=true)
