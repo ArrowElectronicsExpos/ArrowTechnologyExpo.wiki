@@ -1,1 +1,1 @@
-Welcome to the Chicago Arrow Technology Expo wiki!
+Welcome to the Arrow Technology Expo wiki!
