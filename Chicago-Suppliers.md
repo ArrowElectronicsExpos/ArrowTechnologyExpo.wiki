@@ -4,9 +4,9 @@
 * You will be notified by 08/18/2025 if your seminar has been selected.
 
 # General Information
-When:Thursday, October 23, 2025
+When: Thursday, October 23, 2025
 
-Where:The Stonegate Banquet & Conference Centre 2401 W Higgins Rd, Hoffman Estates, IL 60169
+Where: The Stonegate Banquet & Conference Centre 2401 W Higgins Rd, Hoffman Estates, IL 60169
 
 Times:
 * Technical Seminars:    8:30 – 3:00
@@ -18,7 +18,7 @@ Times:
 * $3,000 seminar + booth (FULL booth must be purchased, no sharing or splitting)
 * $2,000 booth (limited to a maximum of 2 suppliers sharing/splitting per booth)
 
-#Registration Sites
+# Registration Sites
 * Booth and Seminar Request Site: https://forms.office.com/r/XrzYd6CRi9
 * Seminar Abstract Submission: https://forms.office.com/r/LU8bi7EF6Z
 
